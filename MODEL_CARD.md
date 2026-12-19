@@ -98,7 +98,7 @@ Core fields all correct, per language (baseline → fine-tuned + rules prompt):
 - Other same-prompt gains: commodity +11.0, unit +10.4, mandi +8.4 and `weight_kg` +7.8 points (74.5% → 82.3%). Raw-message ambiguity flags reach 72.9%.
 - **Regressions:** price per quintal fell from 80.7% to 73.4% in both fine-tuned modes. With the rules prompt, quantity (88.0% → 82.8%) and grade (94.8% → 89.1%) also fell. JSON validity fell from 99.5% to 97.9% (raw) and to **91.7% with the rules prompt**, so about 1 in 12 outputs in that mode cannot be parsed and callers must validate and retry.
 - English fell from 85.0% to 65.0%, but English has only 20 messages (4 messages worse); treat it as a warning, not a measured rate. Telugu (28) and the other groups are also small.
-- A re-run with a 384-token limit and a post-validator gave identical scores, so the invalid outputs are not caused by truncation.
+- A re-run with a 384-token limit gave identical scores, so the invalid outputs are not caused by truncation. Adding the deterministic post-validator (`post.py` in the repository) gave essentially identical scores (unit +0.5 pts with the post-validator; all other fields unchanged). `weight_kg` did not change, so the model's arithmetic is already right; its weight errors come from misreading quantities or units.
 - One training run and one evaluation run; 192 messages, no confidence intervals. The baseline is a pretrained base model, not an instruction-tuned one, so it understates what a good prompt on an instruct model can do.
 
 ## Limitations

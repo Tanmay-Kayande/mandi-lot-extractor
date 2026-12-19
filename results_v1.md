@@ -57,6 +57,7 @@ Models:
 
 - Price per quintal fell 80.7% → 73.4% (−7.3 points). Suspected cause (not yet confirmed): some synthetic training rows label per-maund prices whose numbers are per-quintal amounts, teaching the model to multiply by 2.5 too often.
 - JSON validity fell to 91.7% with the rules prompt (97.9% without). Likely outputs truncated at 256 new tokens.
+- Update (v2 re-run): with max_new_tokens=384 the scores were identical, so truncation is ruled out; the invalid outputs are malformed in other ways.
 - English fell 85% → 65%, but n = 20 (one message = 5 points).
 - Telugu remains weak (21.4%).
 - The baseline is a pretrained base model, not an instruction-tuned one.
