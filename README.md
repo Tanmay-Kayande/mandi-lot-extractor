@@ -85,11 +85,30 @@ Baseline = the untrained base model, prompted with the full schema and rules. Fi
 
 | model | JSON valid | core fields all correct | commodity | weight_kg | price/quintal | ambiguity flags |
 |---|---|---|---|---|---|---|
-| baseline (prompted) | TBD | TBD | TBD | TBD | TBD | TBD |
-| fine-tuned | TBD | TBD | TBD | TBD | TBD | TBD |
-| fine-tuned + rules prompt | TBD | TBD | TBD | TBD | TBD | TBD |
+| baseline: Qwen3-4B-Base, prompted with schema and rules | 99.5% | 37.5% | 58.3% | 74.5% | 80.7% | 26.0% |
+| **fine-tuned**, raw message only | 97.9% | 41.7% | 60.9% | 84.4% | 73.4% | 72.9% |
+| fine-tuned + rules prompt | 91.7% | **50.5%** | 69.3% | 82.3% | 73.4% | 68.8% |
 
-*To be filled from `results/*.json` after the evaluation notebook runs. The baseline is a pretrained base model, not an instruction-tuned one, so it is a weak reference.* "Core fields" are commodity, weight_kg, grade and asking price.
+Core fields are commodity, weight_kg, grade and asking price. Results are from the evaluation notebook run on Kaggle (v1).
+
+Core fields all correct, per language (baseline → fine-tuned + rules prompt):
+
+| language | n | baseline | fine-tuned + rules |
+|---|---|---|---|
+| Hindi | 32 | 53.1% | 78.1% |
+| Hinglish | 73 | 31.5% | 47.9% |
+| Marathi | 39 | 33.3% | 46.2% |
+| Telugu | 28 | 7.1% | 21.4% |
+| English | 20 | 85.0% | 65.0% |
+
+**What improved, and what got worse (v1):**
+
+- Core fields rose from 37.5% to 41.7% with the raw message and to 50.5% with the rules prompt. The raw-message gain is small (+4.2 points, 8 of 192 messages).
+- The clearest gains are ambiguity flags (26.0% → 72.9%) and `weight_kg` (74.5% → 84.4%).
+- **Regressions:** price per quintal fell from 80.7% to 73.4% in both fine-tuned modes. JSON validity fell from 99.5% to 97.9% (raw) and to **91.7% with the rules prompt**, so about 1 in 12 outputs in that mode cannot be parsed and callers must validate and retry.
+- English fell from 85.0% to 65.0%, but English has only 20 messages (4 messages worse); treat it as a warning, not a measured rate. Telugu (28) and the other groups are also small.
+- A re-run with a 384-token limit and a post-validator gave identical scores, so the invalid outputs are not caused by truncation.
+- One training run and one evaluation run; 192 messages, no confidence intervals. The baseline is a pretrained base model, not an instruction-tuned one, so it understates what a good prompt on an instruct model can do.
 
 ## Reproduce
 
@@ -112,7 +131,11 @@ python raw_upload_and_train.py --dataset-id <id> --launch \
 python evaluate.py data/test_gold.jsonl preds/finetuned.jsonl --name finetuned --json-out results/finetuned.json
 ```
 
-The adapter and results links will be added here: Hugging Face TBD, Kaggle TBD.
+## Links
+
+- Hugging Face model: https://huggingface.co/TanX-07/mandi-lot-extractor-qwen3-4b-lora
+- Kaggle model: https://www.kaggle.com/models/tanmaykayande07/mandi-lot-extractor-qwen3-4b-lora
+- Kaggle evaluation notebook: https://www.kaggle.com/code/tanmaykayande07/mandi-lot-extractor-baseline-vs-fine-tuned-eval
 
 ## Limitations
 
