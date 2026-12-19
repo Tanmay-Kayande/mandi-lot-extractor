@@ -103,9 +103,9 @@ Core fields all correct, per language (baseline → fine-tuned + rules prompt):
 
 **What improved, and what got worse (v1):**
 
-- Core fields rose from 37.5% to 41.7% with the raw message and to 50.5% with the rules prompt. The raw-message gain is small (+4.2 points, 8 of 192 messages).
-- The clearest gains are ambiguity flags (26.0% → 72.9%) and `weight_kg` (74.5% → 84.4%).
-- **Regressions:** price per quintal fell from 80.7% to 73.4% in both fine-tuned modes. JSON validity fell from 99.5% to 97.9% (raw) and to **91.7% with the rules prompt**, so about 1 in 12 outputs in that mode cannot be parsed and callers must validate and retry.
+- **Headline (same prompt for both models):** core fields 37.5% → 50.5% (+13.0 points) and ambiguity flags 26.0% → 68.8% (+42.8 points). With the raw message instead, core fields reach only 41.7% (+4.2 points, 8 of 192 messages).
+- Other same-prompt gains: commodity +11.0, unit +10.4, mandi +8.4 and `weight_kg` +7.8 points (74.5% → 82.3%). Raw-message ambiguity flags reach 72.9%.
+- **Regressions:** price per quintal fell from 80.7% to 73.4% in both fine-tuned modes. With the rules prompt, quantity (88.0% → 82.8%) and grade (94.8% → 89.1%) also fell. JSON validity fell from 99.5% to 97.9% (raw) and to **91.7% with the rules prompt**, so about 1 in 12 outputs in that mode cannot be parsed and callers must validate and retry.
 - English fell from 85.0% to 65.0%, but English has only 20 messages (4 messages worse); treat it as a warning, not a measured rate. Telugu (28) and the other groups are also small.
 - A re-run with a 384-token limit and a post-validator gave identical scores, so the invalid outputs are not caused by truncation.
 - One training run and one evaluation run; 192 messages, no confidence intervals. The baseline is a pretrained base model, not an instruction-tuned one, so it understates what a good prompt on an instruct model can do.
