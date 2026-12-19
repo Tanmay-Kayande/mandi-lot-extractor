@@ -1,0 +1,35 @@
+{
+  "input_rows": 1833,
+  "kept": 1594,
+  "kept_by_lang": {
+    "original": 883,
+    "te": 241,
+    "hi": 236,
+    "mr": 234
+  },
+  "kept_by_commodity": {
+    "soybean": 227,
+    "wheat": 207,
+    "maize": 160,
+    "cotton": 160,
+    "onion": 155,
+    "chana": 152,
+    "groundnut": 135,
+    "turmeric": 121,
+    "tur": 120,
+    "paddy": 117,
+    "None": 40
+  },
+  "kept_with_flags": 500,
+  "reject_reasons": {
+    "no_unique_source": 138,
+    "source_row_rejected": 39,
+    "null_commodity_names_other_crop": 19,
+    "bare_price_label_mismatch": 19,
+    "no_source_match": 17,
+    "translation_lost_bag_weight_kg": 2,
+    "invalid_json": 2,
+    "translation_lost_quantity": 2,
+    "dropped_at_final_check": 1
+  }
+}

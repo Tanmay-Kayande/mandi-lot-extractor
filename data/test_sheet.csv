@@ -1,0 +1,193 @@
+﻿id,lang,input,commodity,variety,quantity,unit,bag_weight_kg,grade,price,price_per,mandi,flags
+t001,hinglish,"bhai 40 quintal gehu hai lokwan, A grade, 2650 quintal ka chahiye, Khamgaon mandi",wheat,lokwan,40,quintal,,A,2650,quintal,Khamgaon,
+t002,marathi,"20 man harbhara aahe, 5600 rupaye quintal",chana,,20,maund,,,5600,quintal,,
+t003,hinglish,"kanda 50 bori hai, 18 rupay kilo",onion,,50,bag,,,18,kg,,bag_weight_missing
+t004,hinglish,"kanda 60 bori, ek bori 50 kilo ki, 1500 quintal, Lasalgaon",onion,,60,bag,50,,1500,quintal,Lasalgaon,
+t005,hindi,"मेरे पास 25 क्विंटल सोयाबीन है, 4400 रुपये क्विंटल, इंदौर मंडी",soybean,,25,quintal,,,4400,quintal,Indore,
+t006,hinglish,soya 30 quintal hai bhai,soybean,,30,quintal,,,,,,price_missing
+t007,marathi,"kapus 15 quintal, nahi nahi 18 quintal, 7200 bhav pahije, Akola",cotton,,18,quintal,,,7200,quintal,Akola,
+t008,telugu,"10 tonnulu vadlu unnayi, quintal ki 2300, Warangal market",paddy,,10,tonne,,,2300,quintal,Warangal,
+t009,english,"have 2 tonne turmeric, salem variety, rs 120 per kg",turmeric,salem,2,tonne,,,120,kg,,
+t010,hinglish,"tur 12 quintal, FAQ quality, 7000 bol raha hu",tur,,12,quintal,,FAQ,7000,quintal,,
+t011,hinglish,"makka hai thoda, rate 2100 quintal, Chhindwara",maize,,,,,,2100,quintal,Chhindwara,quantity_missing
+t012,marathi,"शेंगदाणा 8 क्विंटल आहे, ५५ रुपये किलो, लातूर",groundnut,,8,quintal,,,55,kg,Latur,
+t013,hinglish,"saheb 35 qtl chana hai desi, 5450 ka rate chahiye quintal, Latur",chana,desi,35,quintal,,,5450,quintal,Latur,
+t014,hindi,"गेहूं 60 क्विंटल शरबती, भाव 3100 रुपये क्विंटल, सीहोर मंडी",wheat,sharbati,60,quintal,,,3100,quintal,Sehore,
+t015,marathi,"soybean 40 man ahe, 4300 quintal bhav pahije, Washim",soybean,,40,maund,,,4300,quintal,Washim,
+t016,hinglish,"haldi 50 katte hai, ek katta 60 kilo, 130 rupaye kilo, Hingoli",turmeric,,50,bag,60,,130,kg,Hingoli,
+t017,telugu,"patti 20 quintallu undi, quintal ki 7100 kavali, Adilabad",cotton,,20,quintal,,,7100,quintal,Adilabad,
+t018,english,"selling 5 tonne maize, grade B, asking 2200 per quintal",maize,,5,tonne,,B,2200,quintal,,
+t019,hinglish,"tur 25 quintal... nahi nahi 22 hi hai, 7300 quintal, Amravati",tur,,22,quintal,,,7300,quintal,Amravati,
+t020,marathi,"कांदा 80 पोती, एक पोतं ५० किलो, २० रुपये किलो, लासलगाव",onion,,80,bag,50,,20,kg,Lasalgaon,
+t021,hinglish,"moongphali 30 bori hai, rate baad me batata hu",groundnut,,30,bag,,,,,,bag_weight_missing;price_missing
+t022,hinglish,"dhan hai bhai 40 quintal, 2400 ka bhav",paddy,,40,quintal,,,2400,quintal,,
+t023,hindi,"माल तैयार है 15 क्विंटल, 5000 रुपये क्विंटल",,,15,quintal,,,5000,quintal,,commodity_unclear
+t024,hinglish,"gehu 100 man hai, 27 rupaye kilo chalega",wheat,,100,maund,,,27,kg,,
+t025,telugu,"verusenaga 12 quintallu, kilo ki 60, Kurnool",groundnut,,12,quintal,,,60,kg,Kurnool,
+t026,hinglish,"kapaas 10 kwintal, bhav 7000 kwintal, Yavatmal",cotton,,10,quintal,,,7000,quintal,Yavatmal,
+t027,hinglish,"harbhara 50 man hai, 2200 rupaye man ka bhav",chana,,50,maund,,,2200,maund,,
+t028,english,"onion available, 600 rs per quintal, Pimpalgaon",onion,,,,,,600,quintal,Pimpalgaon,quantity_missing
+t029,marathi,"35 क्विंटल हरभरा आहे देशी, ५४५० रुपये क्विंटल भाव, लातूर",chana,desi,35,quintal,,,5450,quintal,Latur,
+t030,hinglish,"chana 35 man desi, 5450 quintal, Latur",chana,desi,35,maund,,,5450,quintal,Latur,
+t031,hinglish,"saheb 35 qtl chana hai desi, 54 rupaye kilo, Latur",chana,desi,35,quintal,,,54,kg,Latur,
+t032,hinglish,"saheb 35 qtl chana hai desi, Latur mandi",chana,desi,35,quintal,,,,,Latur,price_missing
+t033,hindi,"मेरे पास 35 क्विंटल देशी चना है, 5450 का भाव चाहिए, लातूर",chana,desi,35,quintal,,,5450,quintal,Latur,
+t034,hindi,"45 क्विंटल गेहूं है लोकवन, ए ग्रेड, 2700 रुपये क्विंटल, उज्जैन मंडी",wheat,lokwan,45,quintal,,A,2700,quintal,Ujjain,
+t035,hinglish,"gehu 45 man lokwan, A grade, 1080 rupaye man, Ujjain",wheat,lokwan,45,maund,,A,1080,maund,Ujjain,
+t036,marathi,"gahu 80 bori aahe lokwan, ek bori 50 kilo, 2700 quintal, Khamgaon",wheat,lokwan,80,bag,50,,2700,quintal,Khamgaon,
+t037,hinglish,"gehu 80 bori hai lokwan, 27 rupaye kilo chalega, Ujjain",wheat,lokwan,80,bag,,,27,kg,Ujjain,bag_weight_missing
+t038,english,"45 quintal lokwan wheat, grade A, rate 2700, Ujjain mandi",wheat,lokwan,45,quintal,,A,2700,quintal,Ujjain,
+t039,hinglish,"sharbati gehun 30 kwintal hai, 3150 kwintal ka bhav, Sehore",wheat,sharbati,30,quintal,,,3150,quintal,Sehore,
+t040,hindi,"शरबती गेहूं 30 क्विंटल... नहीं 28 क्विंटल है, 3150 रुपये क्विंटल, सीहोर",wheat,sharbati,28,quintal,,,3150,quintal,Sehore,
+t041,hinglish,"sharbati gehu 60 katte hai, ek katta 50 kg, 32 rupaye kilo, Vidisha",wheat,sharbati,60,bag,50,,32,kg,Vidisha,
+t042,marathi,"शरबती गहू 25 मण आहे, 1250 रुपये मण भाव पाहिजे, सीहोर",wheat,sharbati,25,maund,,,1250,maund,Sehore,
+t043,hindi,"शरबती गेहूं है मेरे पास, 3100 रुपये क्विंटल, सीहोर मंडी",wheat,sharbati,,,,,3100,quintal,Sehore,quantity_missing
+t044,marathi,"सोयाबीन 30 क्विंटल आहे, ४४५० रुपये क्विंटल, वाशिम",soybean,,30,quintal,,,4450,quintal,Washim,
+t045,hinglish,"soyaabean 60 katte hai, 50 kilo ka ek katta, 4450 qtl, Dewas",soybean,,60,bag,50,,4450,quintal,Dewas,
+t046,hinglish,"soya 60 katte hai bhai, bhav abhi decide nahi kiya, Dewas",soybean,,60,bag,,,,,Dewas,bag_weight_missing;price_missing
+t047,hindi,"सोयाबीन 40 मन है, 1750 रुपये मन भाव, इंदौर मंडी",soybean,,40,maund,,,1750,maund,Indore,
+t048,telugu,"soybean 25 quintallu undi, quintal ki 4400, Adilabad",soybean,,25,quintal,,,4400,quintal,Adilabad,
+t049,hinglish,"soybean js335 3 tonne hai, FAQ grade, 4500 quintal, Harda",soybean,js335,3,tonne,,FAQ,4500,quintal,Harda,
+t050,english,"selling 3 tonne js335 soybean, FAQ, 45 rs per kg, Harda",soybean,js335,3,tonne,,FAQ,45,kg,Harda,
+t051,hinglish,"soyabin 18 qtl js335, rate 4600... nahi 4500 quintal chalega, Indore",soybean,js335,18,quintal,,,4500,quintal,Indore,
+t052,marathi,"soya js335 50 poti aahe, 45 rupaye kilo, Latur",soybean,js335,50,bag,,,45,kg,Latur,bag_weight_missing
+t053,hindi,"सोयाबीन 20 क्विंटल है, भाव 4450, देवास मंडी",soybean,,20,quintal,,,4450,quintal,Dewas,
+t054,marathi,"लाल कांदा 70 पोती, एक पोतं ५० किलो, १६०० रुपये क्विंटल, लासलगाव",onion,red,70,bag,50,,1600,quintal,Lasalgaon,
+t055,hinglish,"lal kanda 70 bori hai, 16 rupaye kilo, Lasalgaon",onion,red,70,bag,,,16,kg,Lasalgaon,bag_weight_missing
+t056,hindi,"प्याज 40 क्विंटल लाल, 1700 रुपये क्विंटल, नासिक मंडी",onion,red,40,quintal,,,1700,quintal,Nashik,
+t057,telugu,"ullipayalu 30 quintallu unnayi, kilo ki 17 rupayalu, Kurnool",onion,,30,quintal,,,17,kg,Kurnool,
+t058,hinglish,"pyaj 50 bori, ek bori 45 kilo ki, 1650 ka bhav, Pimpalgaon",onion,,50,bag,45,,1650,quintal,Pimpalgaon,
+t059,marathi,"garwa kanda 45 quintal aahe, A grade, 1900 quintal bhav, Pimpalgaon",onion,garwa,45,quintal,,A,1900,quintal,Pimpalgaon,
+t060,marathi,"garwa kanda 45 nahi 52 quintal aahe, 1900 rupaye quintal, Pimpalgaon",onion,garwa,52,quintal,,,1900,quintal,Pimpalgaon,
+t061,hinglish,"kanda 3 tonne hai garwa, 19 rupay killo, Nashik",onion,garwa,3,tonne,,,19,kg,Nashik,
+t062,english,"red onion 25 quintal, grade B, Lasalgaon market",onion,red,25,quintal,,B,,,Lasalgaon,price_missing
+t063,marathi,"कांदा उपलब्ध आहे, १८०० रुपये क्विंटल, सोलापूर",onion,,,,,,1800,quintal,Solapur,quantity_missing
+t064,marathi,"कापूस 22 क्विंटल आहे, ७३०० रुपये क्विंटल, अकोला",cotton,,22,quintal,,,7300,quintal,Akola,
+t065,hinglish,"kapaas 30 man hai, 2900 rupaye man, Rajkot",cotton,,30,maund,,,2900,maund,Rajkot,
+t066,telugu,"patti 15 quintallu undi, quintal ki 7250 kavali, Karimnagar",cotton,,15,quintal,,,7250,quintal,Karimnagar,
+t067,hinglish,"kapas 25 kwintal hai, A grade, 7400 ka bhav, Yavatmal",cotton,,25,quintal,,A,7400,quintal,Yavatmal,
+t068,english,"have 18 quintal bt cotton, 7300 per quintal, Nagpur",cotton,bt,18,quintal,,,7300,quintal,Nagpur,
+t069,telugu,"పత్తి 25 క్వింటాళ్ళు ఉంది, క్వింటాల్ కి 7200, ఆదిలాబాద్",cotton,,25,quintal,,,7200,quintal,Adilabad,
+t070,hinglish,"kapas 14 quintal... nahi 16 quintal hai, 72 rupaye kilo, Wardha",cotton,,16,quintal,,,72,kg,Wardha,
+t071,marathi,"kapus 12 quintal aahe bt, Wardha mandi",cotton,bt,12,quintal,,,,,Wardha,price_missing
+t072,hindi,"कपास 40 मन है, 7100 रुपये क्विंटल, खरगोन मंडी",cotton,,40,maund,,,7100,quintal,Khargone,
+t073,hinglish,"kapaas 800 kilo hai, 73 rupaye kilo chahiye, Jalgaon",cotton,,800,kg,,,73,kg,Jalgaon,
+t074,hindi,"धान 50 क्विंटल बासमती, 3800 रुपये क्विंटल, करनाल मंडी",paddy,basmati,50,quintal,,,3800,quintal,Karnal,
+t075,hinglish,"dhaan 50 man basmati hai, 1500 rupaye man, Karnal",paddy,basmati,50,maund,,,1500,maund,Karnal,
+t076,telugu,"vadlu 8 tonnulu sona masoori, quintal ki 2450, Nalgonda",paddy,sona masoori,8,tonne,,,2450,quintal,Nalgonda,
+t077,telugu,"vadlu 100 bastalu sona masoori, oka basta 75 kg, quintal ki 2400, Suryapet",paddy,sona masoori,100,bag,75,,2400,quintal,Suryapet,
+t078,hinglish,"dhan 60 bori hai 1121, 39 rupaye kilo, Khanna",paddy,1121,60,bag,,,39,kg,Khanna,bag_weight_missing
+t079,hinglish,"dhaan 35 kwintal parmal, FAQ quality, 2350 kwintal, Gondia",paddy,parmal,35,quintal,,FAQ,2350,quintal,Gondia,
+t080,telugu,"వడ్లు 40 క్వింటాళ్ళు ఉన్నాయి, క్వింటాల్ కి 2300, వరంగల్",paddy,,40,quintal,,,2300,quintal,Warangal,
+t081,hinglish,"dhan 45 quintal, nahi 40 quintal hai bhai, 2300 ka bhav, Gondia",paddy,,40,quintal,,,2300,quintal,Gondia,
+t082,english,"paddy 4 tonne ir64, grade B, 2250 per quintal, Khammam",paddy,ir64,4,tonne,,B,2250,quintal,Khammam,
+t083,hindi,"धान तैयार है बासमती, 3750 रुपये क्विंटल, करनाल",paddy,basmati,,,,,3750,quintal,Karnal,quantity_missing
+t084,marathi,"हळद 15 क्विंटल आहे राजापुरी, १३५०० रुपये क्विंटल, सांगली",turmeric,rajapuri,15,quintal,,,13500,quintal,Sangli,
+t085,hinglish,"haldee 40 katte rajapuri, ek katta 50 kilo, 135 rupaye kilo, Sangli",turmeric,rajapuri,40,bag,50,,135,kg,Sangli,
+t086,telugu,"pasupu 12 quintallu nizamabad, quintal ki 12800, Nizamabad",turmeric,,12,quintal,,,12800,quintal,Nizamabad,
+t087,english,"turmeric 1500 kg salem variety, grade A, 130 per kg, Erode",turmeric,salem,1500,kg,,A,130,kg,Erode,
+t088,marathi,"halad 30 poti aahe, rate nantar sangto, Hingoli",turmeric,,30,bag,,,,,Hingoli,bag_weight_missing;price_missing
+t089,hinglish,"haldi 20 man hai salem, 5200 rupaye man, Hingoli",turmeric,salem,20,maund,,,5200,maund,Hingoli,
+t090,telugu,"పసుపు 10 క్వింటాళ్ళు ఉంది, కిలో కి 125, నిజామాబాద్",turmeric,,10,quintal,,,125,kg,Nizamabad,
+t091,marathi,"halad 18 quintal... nahi 16 quintal aahe, 13200 bhav, Sangli",turmeric,,16,quintal,,,13200,quintal,Sangli,
+t092,hinglish,"haldi 2 tonne hai, 12800 quintal chahiye, Nizamabad",turmeric,,2,tonne,,,12800,quintal,Nizamabad,
+t093,hindi,"हल्दी 25 बोरी है, एक बोरी 60 किलो की, भाव 130 रुपये किलो, हिंगोली",turmeric,,25,bag,60,,130,kg,Hingoli,
+t094,marathi,"तूर 20 क्विंटल आहे लाल, ७४०० रुपये क्विंटल, अमरावती",tur,red,20,quintal,,,7400,quintal,Amravati,
+t095,hinglish,"toor 30 bori hai lal, ek bori 50 kg, 74 rupaye kilo, Latur",tur,red,30,bag,50,,74,kg,Latur,
+t096,hindi,"अरहर 15 क्विंटल है, 7200 रुपये क्विंटल, नागपुर मंडी",tur,,15,quintal,,,7200,quintal,Nagpur,
+t097,telugu,"kandulu 18 quintallu unnayi, quintal ki 7350, Warangal",tur,,18,quintal,,,7350,quintal,Warangal,
+t098,hinglish,"tuvar 25 man hai, FAQ grade, 2900 rupaye man, Akola",tur,,25,maund,,FAQ,2900,maund,Akola,
+t099,hinglish,"tur 40 bori hai white, 7500 quintal chahiye, Latur",tur,white,40,bag,,,7500,quintal,Latur,bag_weight_missing
+t100,marathi,"tur 14 quintal aahe, 7400 nahi 7250 quintal chalel, Amravati",tur,,14,quintal,,,7250,quintal,Amravati,
+t101,english,"2.5 tonne red tur, grade A, Amravati mandi",tur,red,2.5,tonne,,A,,,Amravati,price_missing
+t102,hindi,"तूर 10 क्विंटल है, 7300 भाव चाहिए, अकोला",tur,,10,quintal,,,7300,quintal,Akola,
+t103,hinglish,"arhar hai bhai thodi, 7100 quintal ka rate, Parbhani",tur,,,,,,7100,quintal,Parbhani,quantity_missing
+t104,hindi,"मक्का 40 क्विंटल पीला, 2150 रुपये क्विंटल, छिंदवाड़ा मंडी",maize,yellow,40,quintal,,,2150,quintal,Chhindwara,
+t105,hinglish,"makai 80 katte hai, ek katta 50 kilo, 22 rupaye kilo, Chhindwara",maize,,80,bag,50,,22,kg,Chhindwara,
+t106,marathi,"मका 30 क्विंटल आहे, २१०० रुपये क्विंटल, जळगाव",maize,,30,quintal,,,2100,quintal,Jalgaon,
+t107,telugu,"mokkajonna 6 tonnulu undi, quintal ki 2180, Karimnagar",maize,,6,tonne,,,2180,quintal,Karimnagar,
+t108,hinglish,"makka 50 man hai yellow, 860 rupaye man, Chhindwara",maize,yellow,50,maund,,,860,maund,Chhindwara,
+t109,hinglish,"makka 35 kwintal hybrid, grade B, 2100 ka bhav, Dhule",maize,hybrid,35,quintal,,B,2100,quintal,Dhule,
+t110,english,"selling 60 bags maize, 50 kg each, 2150 per quintal, Davangere",maize,,60,bag,50,,2150,quintal,Davangere,
+t111,hinglish,"makai 45 bori hai, rate 2150, Jalgaon",maize,,45,bag,,,2150,quintal,Jalgaon,bag_weight_missing
+t112,marathi,"maka 20 nahi 24 quintal aahe, 2120 quintal bhav, Nashik",maize,,24,quintal,,,2120,quintal,Nashik,
+t113,telugu,"మొక్కజొన్న 20 క్వింటాళ్ళు ఉంది, క్వింటాల్ కి 2200, నిజామాబాద్",maize,,20,quintal,,,2200,quintal,Nizamabad,
+t114,hindi,"मूंगफली 25 क्विंटल बोल्ड, 5800 रुपये क्विंटल, राजकोट मंडी",groundnut,bold,25,quintal,,,5800,quintal,Rajkot,
+t115,hinglish,"moongfali 40 man hai bold, 2300 rupaye man, Gondal",groundnut,bold,40,maund,,,2300,maund,Gondal,
+t116,telugu,"verusenaga 50 bastalu, oka basta 40 kg, kilo ki 58, Kurnool",groundnut,,50,bag,40,,58,kg,Kurnool,
+t117,marathi,"शेंगदाणा 18 क्विंटल आहे, ५९ रुपये किलो, सांगली",groundnut,,18,quintal,,,59,kg,Sangli,
+t118,english,"groundnut 3 tonne g20 variety, grade A, 5900 per quintal, Rajkot",groundnut,g20,3,tonne,,A,5900,quintal,Rajkot,
+t119,hinglish,"mungfali 35 bori hai java, 5700 quintal, Latur",groundnut,java,35,bag,,,5700,quintal,Latur,bag_weight_missing
+t120,hinglish,"moongphali 20 quintal... nahi 18 quintal hai, 5800 quintal, Bikaner",groundnut,,18,quintal,,,5800,quintal,Bikaner,
+t121,telugu,"verusenaga 15 quintallu undi, Kurnool market",groundnut,,15,quintal,,,,,Kurnool,price_missing
+t122,marathi,"shengdana 600 kilo aahe, 60 rupaye kilo, Beed",groundnut,,600,kg,,,60,kg,Beed,
+t123,hindi,"मूंगफली 12 क्विंटल है, 5750 भाव, बीकानेर",groundnut,,12,quintal,,,5750,quintal,Bikaner,
+t124,hindi,"काबुली चना 20 क्विंटल है, ए ग्रेड, 9200 रुपये क्विंटल, इंदौर",chana,kabuli,20,quintal,,A,9200,quintal,Indore,
+t125,hinglish,"dollar chana 30 bori, ek bori 50 kilo ki, 95 rupaye kilo, Neemuch",chana,dollar,30,bag,50,,95,kg,Neemuch,
+t126,marathi,"हरभरा 40 पोती आहे, एक पोतं ५० किलो, ५५०० रुपये क्विंटल, नांदेड",chana,,40,bag,50,,5500,quintal,Nanded,
+t127,telugu,"senagalu 22 quintallu unnayi, quintal ki 5600, Kurnool",chana,,22,quintal,,,5600,quintal,Kurnool,
+t128,hinglish,"channa 15 kwintal desi, 5500 nahi 5400 quintal de dunga, Kota",chana,desi,15,quintal,,,5400,quintal,Kota,
+t129,hinglish,"maal tayar hai 25 quintal, 4200 quintal ka bhav, Indore",,,25,quintal,,,4200,quintal,Indore,commodity_unclear
+t130,marathi,"माझा माल तयार आहे 20 क्विंटल, ५५०० रुपये क्विंटल, लातूर",,,20,quintal,,,5500,quintal,Latur,commodity_unclear
+t131,telugu,"sarakku 30 quintallu ready ga undi, quintal ki 4800, Warangal",,,30,quintal,,,4800,quintal,Warangal,commodity_unclear
+t132,english,"stock ready 40 bags, 50 kg each, asking 3200 per quintal, Nagpur",,,40,bag,50,,3200,quintal,Nagpur,commodity_unclear
+t133,hindi,"माल 35 बोरी तैयार है, भाव बाद में बताऊंगा, उज्जैन",,,35,bag,,,,,Ujjain,bag_weight_missing;commodity_unclear;price_missing
+t134,hinglish,"gehu 5 tonne mp variety, 2750 quintal, Bhopal",wheat,mp,5,tonne,,,2750,quintal,Bhopal,
+t135,marathi,"गहू 35 मण आहे तुकडी, २८ रुपये किलो, अहमदनगर",wheat,tukdi,35,maund,,,28,kg,Ahmednagar,
+t136,hindi,"गेहूं 70 कट्टे हैं, एक कट्टा 50 किलो का, 2680 रुपये क्विंटल, कोटा",wheat,,70,bag,50,,2680,quintal,Kota,
+t137,hinglish,"gehun 1200 kg hai hd2967, FAQ grade, 2650 quintal, Sirsa",wheat,hd2967,1200,kg,,FAQ,2650,quintal,Sirsa,
+t138,english,"wheat 40 maund available, 1060 per maund, Hisar",wheat,,40,maund,,,1060,maund,Hisar,
+t139,marathi,"soybean 55 poti, ek pota 50 kg, 4350 quintal, Buldhana",soybean,,55,bag,50,,4350,quintal,Buldhana,
+t140,hindi,"सोयाबीन 45 क्विंटल पीला, बी ग्रेड, 4250 रुपये क्विंटल, मंदसौर",soybean,yellow,45,quintal,,B,4250,quintal,Mandsaur,
+t141,hinglish,"soya 22 man hai, 44 rupaye kilo, Ujjain",soybean,,22,maund,,,44,kg,Ujjain,
+t142,hinglish,"soya 35 quintal... sorry 32 quintal hai, 4400 quintal, Nagpur",soybean,,32,quintal,,,4400,quintal,Nagpur,
+t143,english,"soybean lot ready, 4450 per quintal, Indore mandi",soybean,,,,,,4450,quintal,Indore,quantity_missing
+t144,marathi,"पांढरा कांदा 50 क्विंटल आहे, २२०० रुपये क्विंटल, अहमदनगर",onion,white,50,quintal,,,2200,quintal,Ahmednagar,
+t145,hinglish,"kanda 90 bori hai golta, ek bori 50 kilo, 14 rupaye kilo, Lasalgaon",onion,golta,90,bag,50,,14,kg,Lasalgaon,
+t146,hindi,"प्याज 30 मन है, 600 रुपये मन, इंदौर मंडी",onion,,30,maund,,,600,maund,Indore,
+t147,hinglish,"pyaaj 40 bori hai bhai, 1500 ka rate, Solapur",onion,,40,bag,,,1500,quintal,Solapur,bag_weight_missing
+t148,telugu,"ullipayalu 60 bastalu unnayi, kilo ki 19, Kurnool",onion,,60,bag,,,19,kg,Kurnool,bag_weight_missing
+t149,marathi,"देशी कापूस 16 क्विंटल, ७१५० रुपये क्विंटल, परभणी",cotton,desi,16,quintal,,,7150,quintal,Parbhani,
+t150,telugu,"patti 3 tonnulu undi, quintal ki 7300, Guntur",cotton,,3,tonne,,,7300,quintal,Guntur,
+t151,hinglish,"kapas 25 man hai h4, 7250 quintal chahiye, Buldhana",cotton,h4,25,maund,,,7250,quintal,Buldhana,
+t152,hindi,"कपास 20 क्विंटल है, ए ग्रेड, भाव 7400, यवतमाल",cotton,,20,quintal,,A,7400,quintal,Yavatmal,
+t153,english,"cotton 12 quintal available, rate to be discussed, Akola",cotton,,12,quintal,,,,,Akola,price_missing
+t154,hindi,"धान 80 बोरी है, एक बोरी 50 किलो, 2350 रुपये क्विंटल, इटारसी",paddy,,80,bag,50,,2350,quintal,Itarsi,
+t155,hinglish,"dhan 60 man hai swarna, 920 rupaye man, Gondia",paddy,swarna,60,maund,,,920,maund,Gondia,
+t156,telugu,"vadlu 50 quintallu swarna, quintal ki 2320, Khammam",paddy,swarna,50,quintal,,,2320,quintal,Khammam,
+t157,english,"selling 7 tonne 1121 paddy, grade A, 3900 per quintal, Ludhiana",paddy,1121,7,tonne,,A,3900,quintal,Ludhiana,
+t158,hinglish,"dhaan 30 katte hai basmati, Ludhiana mandi",paddy,basmati,30,bag,,,,,Ludhiana,bag_weight_missing;price_missing
+t159,marathi,"हळद 10 क्विंटल आहे, ए ग्रेड, १३८०० रुपये क्विंटल, हिंगोली",turmeric,,10,quintal,,A,13800,quintal,Hingoli,
+t160,hinglish,"haldi 500 kilo hai erode, 132 rupaye kilo, Erode",turmeric,erode,500,kg,,,132,kg,Erode,
+t161,telugu,"kandulu 25 bastalu, oka basta 50 kg, quintal ki 7400, Nalgonda",tur,,25,bag,50,,7400,quintal,Nalgonda,
+t162,marathi,"तूर 30 मण आहे, २९५० रुपये मण, बीड",tur,,30,maund,,,2950,maund,Beed,
+t163,hinglish,"tur 15 kwintal hai, FAQ quality, 7300 nahi 7450 quintal, Nanded",tur,,15,quintal,,FAQ,7450,quintal,Nanded,
+t164,hindi,"मक्का 55 क्विंटल सफेद, 2250 रुपये क्विंटल, छिंदवाड़ा",maize,white,55,quintal,,,2250,quintal,Chhindwara,
+t165,hinglish,"makka 25 man hai, 21 rupaye kilo, Chhindwara",maize,,25,maund,,,21,kg,Chhindwara,
+t166,marathi,"शेंगदाणा 45 पोती आहे, एक पोतं ४० किलो, ५८०० रुपये क्विंटल, धुळे",groundnut,,45,bag,40,,5800,quintal,Dhule,
+t167,telugu,"వేరుశెనగ 15 క్వింటాళ్ళు, కిలో కి 62, కర్నూలు",groundnut,,15,quintal,,,62,kg,Kurnool,
+t168,hinglish,"groudnut 20 qtl bold, 5850 ka bhav, Rajkot",groundnut,bold,20,quintal,,,5850,quintal,Rajkot,
+t169,hinglish,"bhai maal hai thoda, 4500 ka bhav, Indore",,,,,,,4500,quintal,Indore,commodity_unclear;quantity_missing
+t170,marathi,"माल 50 पोती आहे, ४२ रुपये किलो, नांदेड",,,50,bag,,,42,kg,Nanded,bag_weight_missing;commodity_unclear
+t171,hindi,"चना है थोड़ा सा, भाव 5500, लातूर मंडी",chana,,,,,,5500,quintal,Latur,quantity_missing
+t172,telugu,"patti undi, rate 7200, Adilabad",cotton,,,,,,7200,quintal,Adilabad,quantity_missing
+t173,english,"40 bags onion available, Pimpalgaon",onion,,40,bag,,,,,Pimpalgaon,bag_weight_missing;price_missing
+t174,marathi,"सोयाबीन ४५ क्विंटल आहे, ४४०० रुपये क्विंटल, वाशिम",soybean,,45,quintal,,,4400,quintal,Washim,
+t175,hindi,"गेहूं ३५ बोरी है, एक बोरी ५० किलो, २७०० रुपये क्विंटल, विदिशा",wheat,,35,bag,50,,2700,quintal,Vidisha,
+t176,hinglish,"chana 28 man... nahi 32 man hai desi, 2200 rupaye man, Latur",chana,desi,32,maund,,,2200,maund,Latur,
+t177,telugu,"vadlu 1500 kg unnayi, kilo ki 24, Warangal",paddy,,1500,kg,,,24,kg,Warangal,
+t178,english,"3 tonne yellow maize, grade C, 2000 per quintal, Chhindwara",maize,yellow,3,tonne,,C,2000,quintal,Chhindwara,
+t179,hinglish,"gehu 40 hai lokwan, 2700 quintal, Ujjain",wheat,lokwan,40,,,,2700,quintal,Ujjain,unit_unclear
+t180,marathi,"soybean 25 aahe, 4400 quintal bhav, Washim",soybean,,25,,,,4400,quintal,Washim,unit_unclear
+t181,hindi,"चना 30 है, 5500 रुपये क्विंटल, इंदौर",chana,,30,,,,5500,quintal,Indore,unit_unclear
+t182,telugu,"patti 20 undi, quintal ki 7200, Adilabad",cotton,,20,,,,7200,quintal,Adilabad,unit_unclear
+t183,hinglish,"kanda 50 hai bhai, 18 rupaye kilo, Lasalgaon",onion,,50,,,,18,kg,Lasalgaon,unit_unclear
+t184,marathi,"shengdana 700 kilo aahe, 58 rupaye kilo, Latur",groundnut,,700,kg,,,58,kg,Latur,
+t185,hinglish,"haldi 400 kilo hai rajapuri, 13000 quintal, Sangli",turmeric,rajapuri,400,kg,,,13000,quintal,Sangli,
+t186,hindi,"मेरे पास 900 किलो चना है, 55 रुपये किलो, कोटा",chana,,900,kg,,,55,kg,Kota,
+t187,telugu,"kandulu 600 kg unnayi, kilo ki 74, Warangal",tur,,600,kg,,,74,kg,Warangal,
+t188,hinglish,"kapas 40 bori hai, 7000 rupaye bori, Akola",cotton,,40,bag,,,7000,,Akola,bag_weight_missing;price_unit_unclear
+t189,marathi,"kapus 10 khandi aahe, 25000 rupaye khandi bhav, Yavatmal",cotton,,10,,,,25000,,Yavatmal,unit_unclear;price_unit_unclear
+t190,hindi,"प्याज 30 क्विंटल है, 400 रुपये प्रति कैरेट, नासिक",onion,,30,quintal,,,400,,Nashik,price_unit_unclear
+t191,hinglish,"haldi 20 quintal, 2500 rupaye per bori, Sangli",turmeric,,20,quintal,,,2500,,Sangli,price_unit_unclear
+t192,english,"soybean 15 quintal, rate 900 per bag, Latur",soybean,,15,quintal,,,900,,Latur,price_unit_unclear

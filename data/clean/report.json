@@ -1,0 +1,55 @@
+{
+  "total": 1500,
+  "kept": 921,
+  "rejected": 579,
+  "reject_reasons": {
+    "persona_or_meta_text": 221,
+    "off_scope_crop": 200,
+    "too_long": 99,
+    "bare_price_marked_unclear": 85,
+    "flag unit_unclear contradicts a filled value": 42,
+    "label_without_commodity_word": 37,
+    "label_contradicts_message": 30,
+    "bad ambiguities": 25,
+    "weight_mismatch": 24,
+    "flag commodity_unclear contradicts a filled value": 23,
+    "price out of bounds": 22,
+    "multiple_commodities_named": 21,
+    "non_india": 19,
+    "flag quantity_missing contradicts a filled value": 14,
+    "flag bag_weight_missing contradicts a filled value": 14,
+    "unknown unit": 9,
+    "price null without price_missing/price_unit_unclear flag": 8,
+    "bag_weight_kg set but unit is not bag": 5,
+    "bag without bag_weight_kg and without bag_weight_missing flag": 3,
+    "unknown commodity": 2,
+    "flag price_missing contradicts a filled value": 1
+  },
+  "kept_by_commodity": {
+    "soybean": 139,
+    "wheat": 115,
+    "chana": 97,
+    "onion": 90,
+    "cotton": 87,
+    "maize": 83,
+    "tur": 78,
+    "paddy": 66,
+    "groundnut": 64,
+    "turmeric": 64,
+    "None": 38
+  },
+  "kept_by_script": {
+    "latin": 891,
+    "devanagari": 19,
+    "telugu_script": 11
+  },
+  "kept_by_unit": {
+    "bag": 365,
+    "quintal": 255,
+    "tonne": 141,
+    "maund": 91,
+    "kg": 51,
+    "None": 18
+  },
+  "kept_with_flags": 296
+}
